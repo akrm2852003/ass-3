@@ -1,0 +1,495 @@
+*{
+    margin: 0;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.home{
+    
+background-image: url(./images/drew-coffman-1872.jpg);
+height: 100vh;
+background-size: 100% 100%;
+background-position: center ;
+overflow: hidden;
+}
+.home .nav-bar{
+    position: fixed;
+    width: 100%;
+    height: 100px;
+   
+}
+.home .nav-bar .nav-img img{
+    height: 48px;
+    margin-top: 24px;
+}
+.home .nav-bar .nav-img{
+float: left;
+
+}
+.home .nav-bar .nav-items{
+float: right;
+}
+
+.home .nav-bar .nav-items ul li{
+    list-style: none;
+    float: left;
+    margin-right: 20px;
+    margin-top: 40px;
+   
+   
+}
+.home .nav-bar .nav-items ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-family: "Alegreya";
+    font-weight: 600;
+
+
+}
+
+/*home child*/
+.home .child{
+    background-color: transparent;
+    text-align: center;
+    margin-top: 250px;
+}
+.home .child h4{
+    font-family: "Alegreya Sans", sans-serif;
+font-weight: 400;
+font-size: 22px;
+color: #FFFFFF;
+}
+.home .child  h1{
+font-family: "Alegreya", serif;
+font-weight: 400;
+font-size:76px;
+color: #FFFFFF;
+}
+.home .child p{
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 24px;
+    font-family: "Alegreya Sans", sans-serif;
+}
+.home .child a{
+    color: white;
+    text-decoration: none;
+
+    background-color:transparent;
+    padding: 20px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: "Alegreya Sans", sans-serif;
+    border: 2px solid #eee;
+}
+.home .child .ancor{
+    margin-top: 50px;
+}
+.home .child .ancor .trans-button{
+   background-color: #8E7754;
+   border: none;
+}
+.scroll{
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    color: #fff;
+    width: 32px;
+    height: 50px;
+    border-radius: 24px;
+    margin: auto;
+    margin-top: 100px;
+   
+}
+.point{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+   background-color: white;
+margin: auto;
+margin-top: 50%;
+}
+
+
+/*who we are*/
+.parent{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    overflow: hidden;
+    height: 4%;
+}
+.parent .first-child{
+float: left;
+width: 40%;
+margin-left: 100px;
+}
+.parent .first-child img{
+    width: 100%;
+}
+
+.parent .second-child{
+float: right;
+width: 40%;
+margin-top:50px ;
+margin-right: 100px;
+
+
+}
+
+.parent .second-child h2{
+    margin-bottom: 40px;
+    font-size: 32px;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-family: "Alegreya";
+}
+.parent .second-child p{
+    margin-bottom: 10px;
+    line-height: 40px;
+    color:#806868 ;
+    font-family: "Alegreya Sans";
+    font-size: 17px;
+}
+.parent .second-child ul{
+    margin-top: 30px;
+    margin-left: -30px;
+
+}
+.parent .second-child ul li span{
+margin-left: 60px;
+margin-top: -30px;
+display: block;
+color:#806868 ;
+font-family: "Alegreya Sans";
+font-size: 17px;
+    
+}
+.parent .second-child ul li{
+     list-style: none;
+     margin-top: 30px;
+ ;
+}
+.parent .second-child ul li img{
+    width: 40px;
+    height: 40px;
+    border: 1px #FA6F6F solid;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+/*Our location*/
+.loc-parent{
+background-color:#F8F8F8;
+margin-top: 50px;
+height: 600px;
+overflow: hidden;
+}
+.loc-parent .loc-child-img{
+
+float: right;
+width: 36%;
+margin-right: 9%;
+margin-left: 5%;
+margin-top: 75px;
+
+}
+.loc-parent .loc-child-img  img{
+  width: 100%;
+  display: block;
+
+ 
+}
+.loc-parent .loc-child-text{
+    height: 360px;
+
+float: left;
+width: 38%;
+margin-right: 5%;
+margin-left: 7%;
+margin-top: 100px;
+line-height: 100%;
+}
+.loc-parent .loc-child-text h2{
+
+font-size: 32px;
+font-weight: 400;
+font-stretch: 100%;
+font-family: "Alegreya";
+margin-top: 50px;
+margin-bottom: 50px;
+margin-left: 50px;
+}
+.loc-parent .loc-child-text p{
+    line-height: 40px;
+    color:#806868 ;
+    font-family: "Alegreya Sans";
+    font-size: 17px;
+    margin-bottom: 50px;
+    margin-left: 50px
+}
+/*Our Baking*/
+
+.bak-parent{
+margin-top: 100px;
+overflow: hidden;
+margin-bottom: 100px;
+}
+.bak-parent .bak-child-text{
+    text-align: center;
+}
+.bak-parent .bak-child-text h2{
+    font-size: 32px;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-family: "Alegreya"; 
+}
+
+.bak-parent .bak-child-text p{
+    color:#806868 ;
+    font-family: "Alegreya Sans";
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 80px;
+}
+.bak-child-img{
+  
+    width: 80%;
+    margin: auto;
+}
+ .bak-child-img .part{
+
+    width: 30%;
+    float: left;
+    margin-left: 3%;
+    text-align: center;
+    
+}
+.bak-child-img .part h4{
+margin-top: 50px;
+font-size: 22px;
+font-weight: 400;
+font-family: "Alegreya"; 
+
+}
+.bak-child-img .part p{
+    margin-top: 25px;
+    color:#806868 ;
+    font-family: "Alegreya Sans";
+    font-size: 17px;
+}
+.bak-parent .bak-child-img .part img{
+    width: 100%;
+}
+
+/*Contact Information*/
+
+.cont-parent{
+background-color: #F8F8F8;
+overflow: hidden;
+margin-bottom: 200px;
+
+}
+.cont-parent .cont-child-text{
+    padding-top: 100px;
+    padding-bottom: 100px;
+width: 40%;
+float: left;
+
+margin: auto;
+}
+
+.cont-parent .cont-child-map{
+    padding-top: 100px;
+    padding-bottom: 100px;
+width: 40%;
+float: right;
+margin-right: 10%;
+}
+.cont-parent .cont-child-text h2{
+font-size: 32px;
+font-weight: 400;
+font-family: "Alegreya Sans" serif;
+margin-bottom: 30px;
+}
+.cont-parent .cont-child-text p{
+font-size: 17px;
+font-weight: 400;
+color:#806868 ;
+font-family: "Alegreya Sans";
+font-size: 17px;
+    line-height: 30px;
+}
+.cont-parent .cont-child-text .p1{
+margin-top: 30px;
+}
+
+.cont-parent .cont-child-text ul{
+    margin-top: 30px;
+    margin-left: -30px;
+
+}
+.cont-parent .cont-child-text ul li span{
+margin-left: 60px;
+margin-top: -30px;
+display: block;
+color:#806868 ;
+font-family: "Alegreya Sans";
+font-size: 17px;
+
+    
+}
+.cont-parent .cont-child-text ul li{
+     list-style: none;
+     margin-top: 30px;
+ 
+}
+.cont-parent .cont-child-text ul li img{
+    background-color: #8E7754;
+    width: 40px;
+    height: 40px;
+    border: 1px #FA6F6F solid;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+}
+
+/* final */
+
+.final-parent{
+height: 500px;
+background-color: #403D38;
+margin-top: -200px;
+margin-bottom: 100px;
+}
+.final-parent .final-child{
+float: left;
+width: 23%;
+height: 300px;
+margin-top: 70px;
+position: relative;
+margin-left: 5px;
+margin-right: 10px;
+}
+.background::after{
+    content: "";
+    top: 20%;
+    position: absolute;
+    width: 300px;
+    height: 200px;
+opacity: 0.1;
+    background-image: url(./images/contact-details-map.png);
+background-position: center;
+background-repeat: no-repeat;
+}
+.final-parent .final-child h4{
+    margin-bottom: 30px;
+color: 
+#FFFFFF;
+font-size: 18px;
+font-weight: 400;
+font-family: "Alegreya";
+}
+.final-parent .final-child .p1 ,.p2{
+
+    color: 
+    
+#969696;
+    font-size: 16px;
+    font-weight: 400;
+    font-family:
+    "Alegreya Sans" ;
+    line-height: 1.8em;
+}
+.final-parent .final-child .p1 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.final-parent .final-child ul{
+list-style: none;
+margin-left: -35px;
+}
+.final-parent .final-child ul li{
+    color:
+#969696;
+    font-size: 16px;
+    font-weight: 400;
+    font-family:
+    "Alegreya Sans" ;
+    margin-top: 20px; 
+    
+    border-bottom: 2px solid #45423D;
+}
+.final-parent .final-child  ul li span img{
+    width: 20px;
+    height: 20px;
+    margin-bottom: -5px;
+
+}
+.final-parent .final-child ul  li .space{
+    width: 5x;
+    height: 15px;
+
+    display: block;
+}
+
+
+.final-parent  .img-style ul li span img{
+    width: 12%;
+    height: 12%;
+
+    margin-right: 5px; 
+     
+ 
+}
+
+
+/* footer */
+
+.footer-parent{
+    margin-top: -100px;
+height: 330px; 
+background-color:#353330 ;
+}
+
+.footer-parent .footer-child{
+text-align: center;
+}
+.footer-parent .footer-child .logo img{
+/* width: 100px;
+height: 100px; */
+margin-top: 50px;
+}
+.footer-parent .footer-child p{
+color: 
+#777777;
+font-family: 
+"Alegreya Sans";
+font-size: 15px;
+font-weight: 400;
+margin-top: 40px;
+}
+
+.footer-parent .footer-child .icons img{
+      background-color: #484540;
+      margin-top: 30px;
+      width: 40px;
+      height: 40px;
+      transition: all 0.3s ease ;
+      border-radius:50%;
+      -webkit-border-radius:50%;
+      -moz-border-radius:50%;
+      -ms-border-radius:50%;
+      -o-border-radius:50%;
+      -webkit-transition: all 0.3s ease ;
+      -moz-transition: all 0.3s ease ;
+      -ms-transition: all 0.3s ease ;
+      -o-transition: all 0.3s ease ;
+}
+.footer-child .icons img:hover {
+    background-color: #00ACED;
+}
